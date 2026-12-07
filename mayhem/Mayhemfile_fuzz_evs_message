@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: evs-message
+cmds:
+  - cmd: /mayhem/fuzz_evs_message
+    libfuzzer: true
+    timeout: 5

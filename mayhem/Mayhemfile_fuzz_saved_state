@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: saved-state
+cmds:
+  - cmd: /mayhem/fuzz_saved_state
+    libfuzzer: true
+    timeout: 5

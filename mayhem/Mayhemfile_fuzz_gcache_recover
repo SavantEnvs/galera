@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: gcache-recover
+cmds:
+  - cmd: /mayhem/fuzz_gcache_recover
+    libfuzzer: true
+    timeout: 5

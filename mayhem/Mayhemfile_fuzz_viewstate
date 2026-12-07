@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: viewstate
+cmds:
+  - cmd: /mayhem/fuzz_viewstate
+    libfuzzer: true
+    timeout: 5

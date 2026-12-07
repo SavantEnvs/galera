@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: period
+cmds:
+  - cmd: /mayhem/fuzz_period
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: pc-message
+cmds:
+  - cmd: /mayhem/fuzz_pc_message
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,6 @@
+project: savantenvs/galera
+target: gmcast-message
+cmds:
+  - cmd: /mayhem/fuzz_gmcast_message
+    libfuzzer: true
+    timeout: 5
